@@ -1,0 +1,77 @@
+{
+  "repo": "OpenMinion/openminion",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "session_id": "triage-OpenMinion-openminion-20261127-1450",
+  "out_path": "triage-brief-OpenMinion-openminion-20261127.md",
+  "reply": "triagemate: I couldn't provide a grounded current general answer because Missing exact-date evidence for an exact-date freshness answer.. Please retry with live data available so I can answer with sources and an exact date.",
+  "stats": {
+    "input_tokens": 46832,
+    "output_tokens": 4359,
+    "cache_read_tokens": 8768,
+    "llm_calls": 10,
+    "tool_calls": 3,
+    "tool_errors": 0,
+    "duration_ms": 154578
+  },
+  "elapsed_ms": 159613,
+  "generated_at": "2026-11-27 14:50 UTC",
+  "brief_bytes": 5570,
+  "verdicts": [
+    {
+      "number": 891,
+      "type": "feature",
+      "severity": "low"
+    },
+    {
+      "number": 889,
+      "type": "bug",
+      "severity": "high"
+    },
+    {
+      "number": 888,
+      "type": "bug",
+      "severity": "high"
+    },
+    {
+      "number": 887,
+      "type": "bug",
+      "severity": "medium"
+    },
+    {
+      "number": 886,
+      "type": "docs",
+      "severity": "low"
+    },
+    {
+      "number": 885,
+      "type": "bug",
+      "severity": "medium"
+    },
+    {
+      "number": 884,
+      "type": "bug",
+      "severity": "low"
+    },
+    {
+      "number": 883,
+      "type": "question",
+      "severity": "low"
+    }
+  ],
+  "expected_numbers": [
+    891,
+    889,
+    888,
+    887,
+    884,
+    883,
+    882,
+    881
+  ],
+  "brief_verified": false,
+  "brief_errors": [
+    "verdict coverage mismatch: brief has [883, 884, 885, 886, 887, 888, 889, 891], fetched issues were [881, 882, 883, 884, 887, 888, 889, 891]",
+    "missing 'Priority queue' section"
+  ],
+  "brief_skeleton": "# Triage Brief \u2014 OpenMinion/openminion\nGenerated: 2026-11-27 14:50 UTC (model: nvidia/nemotron-3-ultra-550b-a55b:free)\nScope: 8 newest open issues (GitHub API, unauthenticated)\n\n## Verdicts\n| # | Title | Type | Severity | Area | Duplicate of | Rationale |\n|---|-------|------|----------|------|--------------|-----------|\n\n## Priority queue\n\n## Notes\n"
+}

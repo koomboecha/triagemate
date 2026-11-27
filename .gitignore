@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+memory/
+.openminion/
+*.log
+demo/*.log
+demo-video/node_modules
+demo-video/out/
